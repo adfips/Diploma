@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local app data
+*.sqlite
+*.sqlite3
+bandit_rollout.sqlite3
+simulator/output/
+
+# IDE
+.idea/
+.vscode/
+
+# Diploma materials
+Диплом/

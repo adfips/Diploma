@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+numpy
+httpx
+pytest
+matplotlib
+pandas
